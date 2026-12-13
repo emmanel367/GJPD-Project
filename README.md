@@ -142,8 +142,8 @@ Accra, Ghana.
 
 ## Official Website
 
-https://govjustpeace.org/
 
+https://govjustpeace.org/dev/
 ---
 
 *Promoting justice, peace, good governance, and responsible leadership in Ghana.*
